@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ColorOS 17 Lock Bar</string>
+    <string name="module_description">Porta la barra inferior Capsule/Stack de ColorOS 17 a Honor MagicOS 11 usando la API oficial de Liquid Glass (com.hihonor.uikit.transparency.api), blur en tiempo real, transiciones fluidas con blur y compatibilidad nativa con el reproductor de música de MagicOS 11.</string>
+</resources>

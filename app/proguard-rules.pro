@@ -1,0 +1,3 @@
+-keep class com.port.coloros17lockbar.hook.LockBarEntry { *; }
+-keep class * implements io.github.libxposed.api.XposedInterface$Hooker { *; }
+-keep class com.hihonor.uikit.transparency.api.** { *; }
